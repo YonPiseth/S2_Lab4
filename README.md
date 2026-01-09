@@ -1,16 +1,26 @@
-# s2_lab4
+# Flutter Theme Lab - S2_Lab4
 
-A new Flutter project.
+This project demonstrates the effective use of `ThemeData` with `Scaffold` in Flutter.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- **Global Theming**: Defines consistent colors and styles for the entire app.
+- **Light/Dark Mode**: Toggle between Light and Dark themes using a Floating Action Button.
+- **Theme Override**: Demonstrates how to override the global theme for a specific screen or widget subtree.
+- **Scaffold Styling**: Shows how `Scaffold` inherits properties like background color and app bar styles from the theme.
 
-A few resources to get you started if this is your first Flutter project:
+## Concepts Covered
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+1.  **Why ThemeData is important**: It ensures consistency, maintainability, and adaptability (e.g., Dark Mode) across the application.
+2.  **Scaffold & Theme**: The `Scaffold` widget automatically consumes `theme.scaffoldBackgroundColor`, `theme.appBarTheme`, and `theme.floatingActionButtonTheme`.
+3.  **Benefits**: Using themes reduces code duplication and allows for dynamic runtime changes, which is far superior to individual widget styling.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to Run
+
+1.  Clone the repository.
+2.  Run `flutter pub get`.
+3.  Run `flutter run`.
+
+## Screenshots
+
+*(Screenshots can be added here)*
